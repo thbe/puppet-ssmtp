@@ -2,8 +2,7 @@ source ENV['GEM_SOURCE'] || "https://rubygems.org"
 
 group :test do
   gem 'coveralls'
-  gem 'facter'
-  gem 'json_pure'
+  gem 'facter', '>= 4.0'
   gem 'metadata-json-lint'
   gem 'puppet'
   gem 'puppet-lint-absolute_classname-check'
@@ -41,7 +40,7 @@ group :acceptance do
   gem 'beaker-hiera'
   gem 'beaker-hostgenerator'
   gem 'beaker-module_install_helper'
-  gem 'beaker-puppet', :git => 'https://github.com/thbe/beaker-puppet.git'
+  gem 'beaker-puppet'
   gem 'beaker-puppet_install_helper'
   gem 'beaker-rspec'
   gem 'beaker-testmode_switcher'
