@@ -41,7 +41,7 @@ describe 'ssmtp', :type => :class do
       when 'FreeBSD'
         it { is_expected.to contain_file('/usr/local/etc/ssmtp/ssmtp.conf').with('ensure' => 'file', 'owner' => 'root', 'group' => 'ssmtp', 'mode' => '0640') }
         it { is_expected.to contain_file('/usr/local/etc/ssmtp/revaliases').with('ensure' => 'file', 'owner' => 'root', 'group' => 'ssmtp', 'mode' => '0644') }
-        it { is_expected.to contain_file('/etc/mail/mailer.conf').with('ensure' => 'file', 'owner' => 'root', 'group' => 'root', 'mode' => '0644') }
+        it { is_expected.to contain_file('/etc/mail/mailer.conf').with('ensure' => 'file', 'owner' => 'root', 'group' => 'wheel', 'mode' => '0644') }
         it 'should generate valid content for ssmtp.conf' do
           content = catalogue.resource('file', '/usr/local/etc/ssmtp/ssmtp.conf').send(:parameters)[:content]
           expect(content).to match('ssmtp')

@@ -50,7 +50,7 @@ class ssmtp::params {
       $revaliases_conf_group            = 'ssmtp'
       $mailer_conf_mode                 = '0644'
       $mailer_conf_owner                = 'root'
-      $mailer_conf_group                = 'root'
+      $mailer_conf_group                = 'wheel'
     }
 
     default  : {
