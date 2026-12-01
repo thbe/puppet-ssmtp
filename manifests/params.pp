@@ -4,7 +4,7 @@
 class ssmtp::params {
 
   # Operating system specific definitions
-  case $::osfamily {
+  case $::os['family'] {
     'RedHat' : {
       $supported                        = true
 
