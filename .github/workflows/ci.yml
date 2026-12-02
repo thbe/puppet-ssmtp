@@ -34,3 +34,6 @@ jobs:
       - name: Run Puppet lint
         run: bundle exec rake lint
 
+      - name: Run rspec-puppet
+        run: bundle exec rake spec
+
